@@ -1190,3 +1190,7 @@ Completed concurrent drawing for my prototype. I think the coding part is not di
 **01-03-15**
 
 Started working on mid-project review. Reviewed the assessment details. Put some thoughts on the project variation from our proposal feedback. Need to discuss with Charlotte and Gaoxin this week.
+
+**03-03-15**
+*6-6:54pm*
+Well, I didn't know I need to keep a work log with provable timestamps until yesterday's R&D lecture. So I put pretty much everything into this wiki. I will from now on update it at my best.
