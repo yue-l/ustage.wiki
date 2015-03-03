@@ -2,7 +2,7 @@
 
 **24-07-2014**
 
-**4-6pm**
+*4-6pm*
 
 I could not attend the first R&D lecture on City campus as I had to work in North Shore from 10am to 2pm. I was informed by other students that I was allocated to UpStage project with Charlotte Paterson, Gaoxin Huang, James Williams, Mikhail Chen and Takuma Sato. I attended the afternoon session on South campus. However, I was provided with limited information as UpStage seemed to be different from the other projects. It is one of the on-going projects and the processes may differ from the other projects. As I was able to contact the other team members via UpStage Facebook page, I asked Charlotte what was covered. For the new members, we need to finalize our project proposal. I am currently reading information about UpStage in order to contribute to the teamwork.
 I also made a draft for all the team availability and uploaded it to the Facebook group page.
@@ -12,7 +12,7 @@ Ultimately, I’d speak to Anne to confirm my allocation. I sent an email to her
 
 **25-07-2014**
 
-**1-3pm**
+*1-3pm*
 
 Today I discussed the shifts for work and confirmed my availability with my manager, so that I will not miss any class for R&D project in the future. I checked my student mailbox and received an email from Anne. The email says that I must contact Anne urgently. I replied the email immediately and scheduled a possible time to go to WT faculty on Monday. Hopefully I’m still allocated with UpStage project.
 For the project, we have come up with possible timeslots for everyone. The afternoons on Tuesday and Thursday seemed potential candidates for our meeting. The time has not been confirmed yet.
@@ -21,7 +21,7 @@ For the project, we have come up with possible timeslots for everyone. The after
 
 **28-07-2014**
 
-**10-11am**
+*10-11am*
 
 I went to see Anne and picked up my project allocation notice this morning. 
 I received an email for Gisela and was informed that our client will come to Auckland on Thursday of this week. On behave of my team, I sent our greetings. I also mentioned about our meeting on the day. Vicki said she possibly will be in the lecture. 
@@ -72,15 +72,15 @@ I wanted to get some feedback from current team, so that we can predict how perf
 
 **31-07-2014**
 
-**8-10am**
+*8-10am*
 
 We met Vicki and had a walk-through with Helen on UpStage. From today's experience, it is obvious that current version has bugs and previous team could not resolve the issue. I must say that we lost our opportunities to ask Vicki about the expectations from our client.
 
-**10-12am**
+*10-12am*
 
 Project lecture, Anne talked about project proposal and what we need to work on. At this point, I think we should start working on this as some assignments will be due by the time.
 
-**2-4pm**
+*2-4pm*
 
 All the new team members attended the meeting. We cleared some questions on the project. From now on, we will start preparing the draft of our proposal. Hopefully we can get our first draft soon so that we can send to Anne and get feedback. The time is quite tight.
 
@@ -88,7 +88,7 @@ All the new team members attended the meeting. We cleared some questions on the 
 
 **01-08-2014**
 
-**8–10am** & **2:40 – 7pm**
+*8–10am* & *2:40 – 7pm*
 
 I started working on our proposal for week 4. I read all the documents from 2009 to the latest documents. I found the errors.
 
@@ -96,7 +96,7 @@ I started working on our proposal for week 4. I read all the documents from 2009
 
 **02-08-2014**
 
-**6:30–9pm**
+*6:30–9pm*
 
 When I was working this afternoon, Gaoxin made a post on our Facebook group page. He said he was not sure about our project, so I met him at WT505 after work. We basically went through the project from my point of view. I tried my best to illustrate to Gaoxi what idea I currently have towards our project. I hope I helped him. I also understand we need to put a lot of work on this project and how teamwork can balance the workload.
 
@@ -104,7 +104,7 @@ When I was working this afternoon, Gaoxin made a post on our Facebook group page
 
 **03-08-2014**
 
-**10-10:30am**
+*10-10:30am*
 
 Availability changes could cause some disputes within the team. Gaoxin said he sent an email to Anne to change our meetings with supervisor; however, he didn't discuss with anyone in the team. This would cause confusions between team members, supervisor and our clients. This should be avoided in the future as from now on, we are working as whole rather than individuals.
 
@@ -112,7 +112,7 @@ Availability changes could cause some disputes within the team. Gaoxin said he s
 
 **04-08-2014**
 
-**4-6:30pm**
+*4-6:30pm*
 
 All new team members worked together and put our writings into our proposal.
 
@@ -120,12 +120,12 @@ All new team members worked together and put our writings into our proposal.
 
 **05-08-2014**
 
-**0-2am**
+*0-2am*
 
 I read an email from Helen saying that v3 is uploaded to 8081. Helen would be happy to create our test accounts. Therefore, I made a post on Facebook. See if anyone else is keen for the accounts.
 Meanwhile I'm working on finding a good method for semester 2 2014 deployment on testing current python code. As all the new team members are lack of knowledge on Python, we would propose us to form up a formal review process in the next 3 months. By looking through the code, we can gain some experience on Python and current the architecture of Version 3.
 
-**10am-1pm** & **2-3pm**
+*10am-1pm* & *2-3pm*
 
 We put our words altogether. I did the formatting. Our first draft looks ready except we still need to work on Gantt chart for future plans.
 
@@ -141,7 +141,7 @@ Attended supervisor meeting. We clarified what we will do in the next and we als
 
 **09-08-2014**
 
-**1:30-9pm**
+*1:30-9pm*
 
 Spent almost the whole day to refine our proposal with Gaoxin. We discussed about new roles “Software Architect” and attempted our planning.
 
@@ -155,7 +155,7 @@ Discussed with Takuma and the team about the developer blog updates. As Takuma a
 
 **11-08-2014**
 
-**10-12pm**
+*10-12pm*
 
 Met all the new team members in the morning. We discussed about our presentation tomorrow. We discussed what were important to tour project. I think that we will focus on emphasize why UpStage is needed. A 10 minutes presentation for 3 people is pretty short.
 
@@ -163,7 +163,7 @@ Met all the new team members in the morning. We discussed about our presentation
 
 **12-08-2014**
 
-**4-6pm**
+*4-6pm*
 
 I have to say that I am not a good presenter. I think I did very bad during our presentation. And one bad thing from our presentation: we did plan every thing in details..I thought it would be enough for us. Well, in the end, there are weakness we need to work on.
 
@@ -173,7 +173,7 @@ Today I also worked with Takuma for our developer blog post. In the post, we wel
 
 **15-08-2014**
 
-**6-8pm**
+*6-8pm*
 
 We received our feedback for our proposal. I think I really need to discuss about our architecture with the other team members. I will modify the objectives soon.
 
@@ -206,7 +206,7 @@ Another day for proposal revision.
 
 **23-08-2014**
 
-**10-11:30pm**
+*10-11:30pm*
 
 Worked on Developer blog update next week. I think we can talk about our plan and let people know what we will do in the next 2 weeks.
 
@@ -214,7 +214,7 @@ Worked on Developer blog update next week. I think we can talk about our plan an
 
 **26-08-2014**
 
-**11am-1pm**
+*11am-1pm*
 
 Worked with Xiangyu and fixed deleting without confirmation.
 
@@ -229,7 +229,7 @@ Had supervisor meeting.
 
 **28-08-2014**
 
-**7-9pm**
+*7-9pm*
 
 Finished Developer blog
 
@@ -237,7 +237,7 @@ Finished Developer blog
 
 **02-09-2014**
 
-**10:30-11pm**
+*10:30-11pm*
 
 Updated Developer blog
 
@@ -245,7 +245,7 @@ Updated Developer blog
 
 **04-09-2014**
 
-**10am-12:30pm**
+*10am-12:30pm*
 
 Today I had my first ever R&D lecture. Jim Buchan was the guest lecturer. We discussed how to write up a cirtical reflection. I summarize Jim's words in such bullet points
 - Reflection is all about learning. Show what I have learned in from the activities.
@@ -256,7 +256,7 @@ How things can be done differently and suggested points.
 I also had a short discussion with Jim as I found my way of learning and what he suggested have similar attributes. I've never found a way to describe how I learn. Now I do.
 For Team contribution, If we can include incidents to our team minutes. It will help us on preparing our profolio in the coming year.
 
-**12:30-12:50pm**
+*12:30-12:50pm*
 
 Besides of the lecture, James and I had short discussion on our progress. Apparently, we are behind as scheduled.
 
@@ -264,7 +264,7 @@ Besides of the lecture, James and I had short discussion on our progress. Appare
 
 **07-09-14**
 
-**8-11pm**
+*8-11pm*
 
 Updated SVN details and practiced how to use SVN for UpStage team. 
 
@@ -272,7 +272,7 @@ Updated SVN details and practiced how to use SVN for UpStage team.
 
 **08-09-14**
 
-**11am-12:30pm**
+*11am-12:30pm*
 
 Updated our plan for next 3-4 weeks and asked everyone's progress on research,
 Showed Charlotte how to use SVN as sometimes, we would get wrong updates for different desktops.
@@ -282,7 +282,7 @@ Solution is to update Tortoisesvn after every commit.
 
 **09-09-14**
 
-**9-10:30pm**
+*9-10:30pm*
 
 Completed developer blog. Await for the other team members to finish their research topics.
 
@@ -290,7 +290,7 @@ Completed developer blog. Await for the other team members to finish their resea
 
 **11-09-14**
 
-**11-11:20am**
+*11-11:20am*
 
 It comes to the end of the week, there is no updated information from Flash research team. There are two issues that we need to deal of:
 Efficiency. How to manage your time efficiently and to be productive.
@@ -301,7 +301,7 @@ I don't understand why people would not do what they promised.
 
 **13-09-14**
 
-**9-11am**
+*9-11am*
 
 Completed Developer Blog, await for other team to finish their research.
 Put my QA hat on. I think the project is way behind of the plan. The team should share responsibilities. This poses a sign of how UpStage project is gonna survive in the future.  Should this be a case of conflicts? If this is not resolved, I shall not resolve the similar issue in the real world
@@ -310,7 +310,7 @@ Put my QA hat on. I think the project is way behind of the plan. The team should
 
 **14-09-14**
 
-**2-2:20pm**
+*2-2:20pm*
 
 Had communication with Takuma. He's been working on Flash. He also said it may be difficult to look for replacement. Well, I don't know
 
@@ -318,11 +318,11 @@ Had communication with Takuma. He's been working on Flash. He also said it may b
 
 **16-09-14**
 
-**12-12:10pm**
+*12-12:10pm*
 
 Discussed with Xiangyu about our next meeting about video streaming technologies. I will meet him on Thursday morning.
 
-**2-3pm**
+*2-3pm*
 
 Webcam Capture project uses vlcj package and the other external libraries.
 
@@ -330,11 +330,11 @@ Webcam Capture project uses vlcj package and the other external libraries.
 
 **18-09-14**
 
-**12:40-3pm**
+*12:40-3pm*
 
 As we expected the video streaming technologies are difficult to develop, the result seems reasonable. As far as I know Webcam Capture project uses at least 5 known external packages. Some of the packages have stopped evolving. From my observation, Webcam Capture remains active. I think it worth having a further investigation.
 
-**3:20-3:30pm**
+*3:20-3:30pm*
 
 Another thing worth thinking about: We really need to find a proper way to deal with delay.
 The Developer Blog has been overdue for almost a week, yet the Flash update is imcomplete. From my working experience, there shall not be any execuse for this as none of the team members who did research on Flash, notified the rest of the team that they could not finish the tasks.
@@ -343,7 +343,7 @@ The Developer Blog has been overdue for almost a week, yet the Flash update is i
 
 **23-09-14**
 
-**12-12:10pm**
+*12-12:10pm*
 
 Resend an email to Anne for change of meeting time on Thursday.
 This can be a good point for team management. How to organize the team workload and distribute work to each team member.
@@ -358,7 +358,7 @@ As I don't receive any notice from Anne, there will be a risk for meeting tomorr
 
 **25-09-14**
 
-**2hrs**
+*2hrs*
 
 Received confirmation from Anne. As she said she'd be busy, we cancelled the meeting and postponed it to the next Thursday.
 
@@ -369,7 +369,7 @@ I am very critical about Design Sciences methodlogy.
 
 **26-09-14**
 
-**1hr**
+*1hr*
 
 James asked us to post our work. I don't see the point as I have asked everyone to post their status on and not all team members responded. I guess this is how to deal with a group of developers. Not all of us are efficient and willing to undertake responsibilities.
 
@@ -377,13 +377,15 @@ James asked us to post our work. I don't see the point as I have asked everyone 
 
 **27-09-14**
 
-**9-10am**
+*9-10am*
 
 Today I updated full details of my research for UpStage so far.
 
+
+
 **29-09-14**
 
-**9-9:10am**
+*9-9:10am*
 
 Today Takuma called me. We discussed about our fortnight posts. I think if we have a chance, I want to get some permission from the others, so that I can play with the current code and make some improvement.
 I need to think for the our future stance as we may not expect many things. Fear is always a good guide. If we have fear and then next topic for us is how to solve those challenges.
@@ -392,7 +394,7 @@ I need to think for the our future stance as we may not expect many things. Fear
 
 **02-10-14**
 
-**6hrs**
+*6hrs*
 
 I had supervisor meeting with Anne and all the team members. We discussed about our research topic. Anne suggested us to produce a matrix for different projects comparison. I brought up the Developer Blog as one of our topic. I got some ideas that having update is an important way to build up communication channel with our clients. Next time, if we could not come up with a updated status of current project, I will still make a post and describe our current situation. As when we have difficulties, people who read the post may offer they help, and this is how Software Development works for Open Source projects.
 We also discussed about our status report on our research. We need to come up with a matrix to measure our replacement candidates.
@@ -404,7 +406,7 @@ There is an issue for us. As I noticed Gaoxin could not understand our conversat
 
 **09-10-14**
 
-**9-10pm**
+*9-10pm*
 
 Worked on our comparison of technologies.
 
@@ -412,7 +414,7 @@ Worked on our comparison of technologies.
 
 **10-10-14**
 
-**9am-9:30am**
+*9am-9:30am*
 
 Since our last meeting, we worked on our research topics. We created a status report on what we have achieved, and we also submitted 3 comparison charts of different technologies.
 I sent the document to Anne this morning.
@@ -427,7 +429,7 @@ I also think about if I can get some feedback from the other half of the team, a
 
 **16-10-14**
 
-**10:20-10:45am**
+*10:20-10:45am*
 
 Rescheduled supervisor meeting time. Confirmed with every team member.
 
@@ -435,12 +437,12 @@ Rescheduled supervisor meeting time. Confirmed with every team member.
 
 **17-10-14**
 
-**4-7pm**
+*4-7pm*
 
 Had supervisor meeting today. We discussed about our planning, Status Report. I think Anne is not satisfied from current result. Honestly, I'm not happy with our current work for UpStage.
 Due to my poor availability, it is difficult to put a lot of time on UpStage. I need to come up with a plan for summer so that we can start doing something.
 
-**7-8pm**
+*7-8pm*
 
 I don't know how to handle the time though. I need to discuss with Charlotte and Gaoxin.
 
@@ -452,7 +454,7 @@ Something important:
 
 **21-10-14**
 
-**8pm-12am**
+*8pm-12am*
 
 Received a notice from Helen as she was doing the testing on UpStage. This issue seemed appearing in the beginning of this year. This caused me reconsidering our work. Our goal is to achieve academical results from the research area. By doing research, we couldn't spend equivalent time on communicating with our clients. We need a way to work with both of them. This will require a lot of attention on work details and organized team work layout.
 
@@ -463,7 +465,7 @@ When creator upload media, the stage should update, however, there is a way that
 
 **23-10-14**
 
-**2hrs**
+*2hrs*
 
 Today I provided some ideas on James' poster. 
 
@@ -471,7 +473,7 @@ Today I provided some ideas on James' poster.
 
 **29-10-14**
 
-**10am-2pm**
+*10am-2pm*
 
 Started working on current code in Version 3. So far, I can tell the previous team attempted to implement UpStage with MVC design pattern.
 From my observation, it seems odd that the game logic seems implemented in ActionScript, and the server side is implemented in Python.. I'm not entirely sure how Python works with ActionScript.
@@ -484,7 +486,7 @@ The problem is we don't know how the data getting updated. There may be bugs bet
 
 **30-10-14**
 
-**9am-4pm**
+*9am-4pm*
 
 Had regression test in the morning. It was late though, tested backdrops synchronization issue. However, we didn't get the same error. Could some other issues caused the problem?
 
@@ -495,7 +497,7 @@ With a set of further tests on UpStage in the evening. Found the bug deeply embe
 
 **03-11-14**
 
-**4-6pm**
+*4-6pm*
 
 A thought of what the right way of our project should be:
 The Twisted package on Python for the server end seems okay.
@@ -507,7 +509,7 @@ Python on the server end seems quite efficient.
 
 **05-11-14**
 
-**2-8pm**
+*2-8pm*
 
 Undertaking a project is the same as taking a job as a professional in the industry. I observed some facts in our work. These facts can be devastating to our project. An example is to produce regression tests. As I read through, the summary of regression test. There are only two issues reported explicitly. I made me wonder if there are only two issues in our project, or I was lucky enough to find the issues???
 I reckon honesty is always required in any position. The quality of our product decreases when the team members start faking the facts. I think the processes must be verified.
@@ -516,7 +518,7 @@ I reckon honesty is always required in any position. The quality of our product 
 
 **12-11-14**
 
-**2-5pm**
+*2-5pm*
 
 The most difficult task in our project is to figure our what to do next. Planning is a very difficult task. 
 Prepared Developer post for next month.
@@ -527,7 +529,7 @@ Contacted with client regarding my leaving in the next 3 weeks
 
 **24-11-14**
 
-**11am-3pm Beijing time**
+*11am-3pm Beijing time*
 
 Today I tried to install UpStage server. I had a problem on installing the new package: python-twisted. I had version 14 installed; however, the current UpStage product requires 8.2-9. We may need to pay some attention to the implementation.
 
@@ -535,7 +537,7 @@ Today I tried to install UpStage server. I had a problem on installing the new p
 
 **29-11-14**
 
-**9-11am 6-10pm Beijing time**
+*9-11am 6-10pm Beijing time*
 
 UpStage server build involves Apache Ant build package. So far 3.2 uses commands such as:
 ant build
@@ -551,11 +553,11 @@ rsynth package couldn't be found via apt-cache. There are packages called ams & 
 
 **13-12-14**
 
-**12pm-3pm**
+*12pm-3pm*
 
 I started look into the code of UpStage v3.3. Found Python-Twisted package is not updated correspondingly, which remains in v8.2. The latest Python-Twisted version is 14.02. 
 
-**8pm-12am**
+*8pm-12am*
 
 Looked into why do we need video streaming server. The article below is quite introductory, it is not much Acdemic.
 http://wolfcrow.com/blog/what-is-a-streaming-server/
@@ -564,7 +566,7 @@ http://wolfcrow.com/blog/what-is-a-streaming-server/
 
 **14-12-14**
 
-**12am-5am**
+*12am-5am*
 
 Continued yesterday's work. To upgrade PyTwisted, I need to understand how ant works as it controls the project build processes.
 
@@ -577,7 +579,7 @@ Made a plan on preparing video streaming technology research.
 - To show the differences of the technologies on different usage.
 - A prototype that can be presented.
 
-**11:30am-4pm**
+*11:30am-4pm*
 
 Organized time track. Completed Developer blog.
 Received a message from Gaoxin saying he's got nothing to put on developer blog. 
@@ -588,7 +590,7 @@ Therefore, I will post my activities on developer blog.
 
 **15-12-14**
 
-**10pm-12am**
+*10pm-12am*
 
 Started my research plan on Video Streaming technologies. I will research on both the hosting and the client side.
 
@@ -598,7 +600,7 @@ Also today I received some information from Martin regarding the outdated Twiste
 
 **16-12-14**
 
-**12-2am**
+*12-2am*
 
 Continued to work on UpStage build version. I'm not sure if 
 - libgdbmg means libgdbm-gst
@@ -607,15 +609,15 @@ Continued to work on UpStage build version. I'm not sure if
 Also received reply from Helen, Martin and Vicki regarding current UpStage concurrency issues. Martin suggested that the restrict coupling issue caused such problems.
 Maybe I need to see if I can change the situations.
 
-**2:40-2:50pm**
+*2:40-2:50pm*
 
 Revisited the email from Helen. As she said the best move is to keep working on the current build rather than a total new design and with the same issues. Therefore, I think we need to focus on current code. See if we can loose the tight coupling situations.
 
-**7-8:30pm**
+*7-8:30pm*
 
 From my client and previous developer's response, UpStage releases have always been with different bugs. Maybe I can apply my knowledge on Design Patterns to solve this issue. As I think it is not responsible to release trouble-prone versions though AUT development teams always have their own matching orders.
 
-**9:30-12:00am**
+*9:30-12:00am*
 
 Tried to build UpStage at home again. I think I need to try to install an x86 debian server as rsynth_2.0-6.deb would not install due to the architecture. I should have known this. However, it is also clearly indicating why a new UpStage is needed.
 
@@ -623,7 +625,7 @@ Tried to build UpStage at home again. I think I need to try to install an x86 de
 
 **17-12-14**
 
-**12-12:50am**
+*12-12:50am*
 
 Carried on build UpStage from yesterday. I successfully setup my own UpStage Server at home.
 
@@ -631,7 +633,7 @@ Carried on build UpStage from yesterday. I successfully setup my own UpStage Ser
 
 **22-12-14**
 
-**3-5pm**
+*3-5pm*
 
 Started working on UpStage code. From my observation, there seems a misunderstanding among developers. When I started this project, I was told that we will need a new design; however, I found all the previous teams contributed on the current running version. 
 
@@ -641,14 +643,15 @@ I also have an idea on testing. Maybe I can open multiple tabs on one computer, 
 
 **23-12-14**
 
-**1-3:30pm**
+*1-3:30pm*
 
 Rebuilt UpStage server on my local computer. Practiced how to set up Debian Server properly. I think *nix OS have the same intention on installing packages.
 
 
 
 **24-12-14**
-**10am-4pm**
+
+*10am-4pm*
 
 As there are many problems on building the server in my local network. (the problem is it needs support from various dependencies, and some of the dependencies only work for x86 architecture).
 Dependencies are:
@@ -666,7 +669,7 @@ From today's work, I ultimately learned how to build software product from scrat
 
 **25-12-14**
 
-**12pm-4:30pm**
+*12pm-4:30pm*
 
 For our Flash research, the situation seems more complicated than I expected. Netscape Plug-in API (NPAPI) will not be supported in Google Chrome & Chromium. This leads to an urgent call for HTML5 stack to develop a better product.
 
@@ -678,7 +681,7 @@ http://socket.io/get-started/chat/
 
 **26-12-14**
 
-**1–2am**
+*1–2am*
 
 Tried Chrome/Chromium on Windows 8 and GNU/Linux distro. So after my research, I found the most important issue is not Video Streaming technologies. The replacement of Flash plugin is urgent. There is a detailed time frame for the NPAPI deprecation. As html/css/js are suitable for most web application development. 
 
@@ -695,9 +698,7 @@ I also need to think about developer blog.
 
 **29-12-14**
 
-**1:40-3am**
-
-**7-8:45am**
+*1:40-3am* & *7-8:45am*
 
 When working with code, there are functions in the similar names. Such issue creates a bit of confusion  to me as I don't have prior experience with the code:
 Construct.as could be used for creating the scene. The next move should be changing the code a bit then restart my test server.
@@ -721,12 +722,12 @@ http://stackoverflow.com/questions/9754562/python-asynchronous-httprequest
 
 **31-12-14**
 
-**1:30-2:25am**
+*1:30-2:25am*
 
 Worked on upstage/server/upstage-admin Python script. It seems setting up a session between the client & server. 
 The following Python script code are important; I gradually make some progress.
 - upstage-admin invokes the code from upstage-server.
--“Under an OS model?”, The server forks current parent's resource. I wonder if I can write it running as a Thread. I don't know the consequence of the work.
+- “Under an OS model?”, The server forks current parent's resource. I wonder if I can write it running as a Thread. I don't know the consequence of the work.
 
 Line # 137
 Under upstage/server/src/upstage-server, line 184, “do_it()” function is way too ambiguous.
@@ -739,7 +740,7 @@ reactor.listenTCP(config.SWF_PORT, factory)
 
 I guess UpStage listens to 2 different channels; therefore, data loss would happen when any of the policy/error arises.
 
-**10-11:17am**
+*10-11:17am*
 
 I found UpStage uses different web frameworks. I think if it is possible to use less dependencies.
 
@@ -747,7 +748,7 @@ I found UpStage uses different web frameworks. I think if it is possible to use 
 
 **06-01-15**
 
-**7-10:45pm**
+*7-10:45pm*
 
 This is the first day that I work on the new design of Flash replacement.
  
@@ -774,7 +775,7 @@ http://localhost:8080
 
 **08-01-15**
 
-**10-11pm**
+*10-11pm*
 
 Carried on looking into Node.js. 
 
@@ -782,7 +783,7 @@ Carried on looking into Node.js.
 
 **09-01-15**
 
-**10-11:35pm**
+*10-11:35pm*
 
 Studied Node.js code and server setup processes.
 Ready to code for a little chat application.
@@ -791,7 +792,7 @@ Ready to code for a little chat application.
 
 **12-01-15**
 
-**11pm -12am**
+*11pm-12am*
 
 After my first trial, Nodejs shows good use of a chat room; however, I've not figured it out how to make TTS working.
 Nodejs as a server, using non-blocking programming with single thread execution shall reduce the pressure on the server.
@@ -800,20 +801,18 @@ Nodejs as a server, using non-blocking programming with single thread execution 
 
 **13-01-15**
 
-**12-1am**
-
-**12pm-1:30pm**
+*12-1am* & *12pm-1:30pm*
 
 by using node-tts-api, I would get a ref link to play the sound from a remote site; however, I dont know how to play it on the web application. Apparently, it would easier to do it on a Mac with “say”. Then I felt if the API only works locally rather than from a server. So many unknowns.
 http://tts-api.com provides high quality of text to speech features; however, it seems not other alternative voice.
 Organized a meeting with Gaoxin this Saturday.
 
-**4-7pm**
+*4-7pm*
 
 I went to the lab. Charlotte was there. We discussed what we have done and project progress.
 Installed espeak on my Manjaro Linux. Set a new nodejs project TTS. Have cylon module installed. cylon works.
 
-**8:40-9:20pm**
+*8:40-9:20pm*
 
 Tried to set up cylon on the server-end; no thing happened when client-side entered any text.
 
@@ -821,7 +820,7 @@ Tried to set up cylon on the server-end; no thing happened when client-side ente
 
 **14-01-15**
 
-**12-12:45pm**
+*12-12:45pm*
 
 Tried to look up for passing voice to the client-side. Maybe I can take a look at the drawing application.
 
@@ -829,7 +828,7 @@ Tried to look up for passing voice to the client-side. Maybe I can take a look a
 
 **16-01-15**
 
-**9:05am-10:30pm**
+*9:05am-10:30pm*
 
 Worked on developer blog.
 
@@ -837,7 +836,7 @@ Worked on developer blog.
 
 **18-01-15**
 
-**10-11pm**
+*10-11pm*
 
 Tried to put drawing app into the chat. I need to work on CSS first, so that I can move the drawing canvas aside.
 Currently, drawing canvas blocks the view of chat board. Also received an error message from Node server. The cause is yet clear at this stage.
@@ -846,7 +845,7 @@ Currently, drawing canvas blocks the view of chat board. Also received an error 
 
 **20-01-15**
 
-**7-9pm**
+*7-9pm*
 
 Worked on bootstrap.
 http://www.bootply.com/sGKpoQPoMi
@@ -856,7 +855,7 @@ The example above shows how to draw lines with bootstrap components.
 
 **21-01-15**
 
-**3-6pm**
+*3-6pm*
 
 If we need to develop UpStage in Nodejs, we also need to learn JSON package specification. The JSON file will tell the system how to build the application on the server side and list all the dependencies.
 
@@ -866,7 +865,7 @@ Nodejs can also be deployed on Microsoft Azure Cloud Service. It seems an altern
 
 **22-01-15**
 
-**7-10:30pm**
+*7-10:30pm*
 
 Worked on summer summary.
 
@@ -874,7 +873,7 @@ Worked on summer summary.
 
 **23-01-15**
 
-**2-6pm**
+*2-6pm*
 
 Summer Summary.
 http://agilewebstrategy.org/2014/01/30/10-things-i-learned-while-building-my-prototype-with-node-js/
@@ -884,7 +883,7 @@ http://www.williammalone.com/articles/create-html5-canvas-javascript-drawing-app
 
 **24-01-15**
 
-**8-10pm**
+*8-10pm*
 
 I think Nodejs gives me a better understanding on how Python Twisted framework works. Both Node js  and Python Twisted are based on the event-driven programming paradigm. Both frameworks use non-blocking programming and callback functions.
 Can we use JavaScript to replace all the functions of ActionScirpt??
@@ -897,7 +896,7 @@ https://sketch.io/sketchpad/
 
 **27-01-15**
 
-**8-9:30pm**
+*8-9:30pm*
 
 Worked on Bootstrap. I think it is a way of layout customization for a web page. I found it strange as it seems a bunch of rules for rendering the layout (yes CSS3).
 I discussed project issues with Ming this evening. I found it is difficult to lead a team, especially when our research area is not well defined. Ming suggested me if I can assign work to each team member, so that everyone can have something to contribute to the project.
@@ -906,7 +905,7 @@ I discussed project issues with Ming this evening. I found it is difficult to le
 
 **28-01-15**
 
-**1-2pm**
+*1-2pm*
 
 Worked on Bootstrap. 
 
@@ -914,7 +913,7 @@ Worked on Bootstrap.
 
 **29-01-15**
 
-**4:25-5pm**
+*4:25-5pm*
 
 It's been a long time not hearing from Anne. I can't receive confirmation about my project progress. Well, I think I just need to carry on what I think the right thing to do.
 I currently need to do a lot practice with Bootstrap, so that I can gain as much as experience with it.
@@ -925,7 +924,7 @@ I found research is difficult. I always have to learn something new, then use th
 
 
 
-**10:30pm-12am**
+*10:30pm-12am*
 
 Worked on Bootstrap for preparing the layout for new UpStage application.
 Bootstrap uses 12 grids to customize a web page. I currently use col-md-2/4/8/12. All the tags must be defined in corresponding css file. I'm confused about on bootstrap file.
@@ -938,7 +937,7 @@ http://jsfiddle.net/avrahamcool/vtxnF/10/
 
 **30-01-15**
 
-**7-9pm**
+*7-9pm*
 
 Continued yesterday's work. Completed the layout for UpStage Bootstrap prototype. I started feeling comfortable with CSS3 and Bootstrap.
 There are issues pending: how to fix the size of the screen? As our new product will support mobile devices. Bootstrap offers different utilities for devices. Yet to find out anything.
@@ -947,7 +946,7 @@ There are issues pending: how to fix the size of the screen? As our new product 
 
 **31-01-15**
 
-**6-7pm**
+*6-7pm*
 
 Well, why Bootstrap is good for mobile first projects? Here is an example to demonstrate how bootstrap works:
 https://scotch.io/tutorials/understanding-the-bootstrap-3-grid-system
@@ -973,7 +972,7 @@ There is still a problem for setting the height of the whole application. When c
 
 **02-02-15**
 
-**10-11am**
+*10-11am*
 
 Started working on putting drawing functions into the current prototype. Had difficulties with JSLint, a formatting tool for Atom editor.
 
@@ -986,7 +985,7 @@ I found communication is difficult to manage, especially when most of the team m
 
 **03-02-15**
 
-**8:30pm-0am**
+*8:30pm-0am*
 
 Carried on Bootstrap research on Modal/Dialog. I found the idea easy though, I couldn't make it work. Then I looked up online. 
 
@@ -994,7 +993,7 @@ Carried on Bootstrap research on Modal/Dialog. I found the idea easy though, I c
 
 **04-02-15**
 
-**0-1:50am**
+*0-1:50am*
 
 Some said there is a conflict between Bootstrap and Firefox 25. Then I created  a Modal example in html. The page shows Bootstrap Modal. I think if I use the embedded template causing the issue.
 Another issue is I don't know where to put the modal block. Should it be in the body or somewhere else?? How to trigger the modal????
@@ -1003,7 +1002,7 @@ Another issue is I don't know where to put the modal block. Should it be in the 
 
 **07-02-15**
 
-**8-9pm**
+*8-9pm*
 
 Summarized the work from past few days.
 Worked on page Modal with JQuery and Bootstrap.
@@ -1013,7 +1012,7 @@ I found difficult to organize a meeting with Anne as this is probably one of the
 
 **08-02-15**
 
-**7-8pm**
+*7-8pm*
 
 Practiced about Websocket and Socket.io. Since current PyTwisted framework and Node.js use non-blocking programming, I feel if there is a better way to debug the current implementation.
 
@@ -1021,11 +1020,11 @@ Practiced about Websocket and Socket.io. Since current PyTwisted framework and N
 
 **09-02-15**
 
-**4-4:30pm**
+*4-4:30pm*
 
 git how to restore previous commit.
 
-**10:30-11:10pm**
+*10:30-11:10pm*
 
 Fixed modal toggle issues. As Nodejs seems different from regular Object Oriented paradigm, I found all I need is to write events/handers. JavaScript seems doing the job. Next work is to rewrite the modal partial. 
 
@@ -1033,7 +1032,7 @@ Fixed modal toggle issues. As Nodejs seems different from regular Object Oriente
 
 **10-02-15**
 
-**12-3:15pm**
+*12-3:15pm*
 
 Today I worked on comparing the difference between PyTwisted and Nodejs. Both Twisted and Node are event-driven I/O framework. The advantages are: Node is easier to understand and implement. Twisted is good for people who have been doing quite a bit of Python.
 Completed developer blog
@@ -1042,7 +1041,7 @@ Completed developer blog
 
 **11-02-15**
 
-**7:30-10pm**
+*7:30-10pm*
 
 Reworked on current Node trial. Removed extra files from repository.
 
@@ -1052,7 +1051,7 @@ Reworked on current Node trial. Removed extra files from repository.
 
 Today I didn't do much work on UpStage prototype. I had a conversation with a friend. We discussed about what to do in a long term. Then somehow I came up with such idea: the best way to do an ongoing project is to do my best everyday from the start to the end.
 
-**11:20-11:35pm**
+*11:20-11:35pm*
 
 Worked on front/back ends on updating the number of audience. Task has been resolved.
 
@@ -1060,7 +1059,7 @@ Worked on front/back ends on updating the number of audience. Task has been reso
 
 **14-02-15**
 
-**1-4am**
+*1-4am*
 
 Worked on modal. How to pass modal information to the page. Still work in progress.
 
@@ -1068,7 +1067,7 @@ Worked on modal. How to pass modal information to the page. Still work in progre
 
 **15-02-15**
 
-**6-8pm**
+*6-8pm*
 
 I made progress on event based programming. I'm now confident with JavaScript.
 Since we didn't receive anything from Anne a week ago, I organized a team meeting instead. I will meet Charlotte and Gaoxin tomorrow. I may choose the Authoritarian way to manage my team. 
@@ -1084,7 +1083,7 @@ A prototype in Nodejs, Bootstrap, JQuery, and TTS features.
 
 **16-02-15**
 
-**4:30-6:30pm**
+*4:30-6:30pm*
 
 Had team meeting with Charlotte and Gaoxin. Decided what to do in the next:
 - I will keep working on the Node.js implementation.
@@ -1118,7 +1117,7 @@ http://threedubmedia.com/code/event/drag
 
 **20-02-15**
 
-**12-1pm**
+*12-1pm*
 
 Worked on CSS positioning. Current Node prototype is written flow. When components' sizes increases , the page becomes scroll-able. We should override some tags from Bootstrap CSS, and write my own CSS sheet.
 
@@ -1126,7 +1125,7 @@ Worked on CSS positioning. Current Node prototype is written flow. When componen
 
 **21-02-15**
 
-**10am-2:50pm**
+*10am-2:50pm*
 
 Today I worked on drawing feature for my prototype. There is one thing interesting in drawing: whether to draw a circle or rectangle as a dot. I checked the efficiency between drawing circles and rectangles. It seems drawing rectangles is faster in browser response.
 http://jsperf.com/canvas-rect-vs-circle
@@ -1135,16 +1134,16 @@ http://jsperf.com/canvas-rect-vs-circle
 
 **22-02-15**
 
-**8:30-10am**
+*8:30-10am*
 
 Today, I started preparing the documentation for my prototype. I followed the form from Charlotte. Consider the processes from Design Science interchangeable, I don't know if I get right for filling the sheet. Await for Charlotte's reply on my question.
 
-**6-6:30pm**
+*6-6:30pm*
 
 Worked on client-side for concurrent drawing. I found server get the drawing request and send it back to the client. But whenever, it does, nothing actually happens on the browser.
 http://diveintohtml5.info/canvas.html
 
-**8-10pm**
+*8-10pm*
 
 Well, I solved the problem. Since I've been doing Java for quite a long time, I thought JavaScript would work exactly the same way. I was wrong. JavaScript and Java are not exact the same in code execution. When I did in the first time, I placed JavaScript drawing function at the bottom of my code; therefore, I click on the canvas, I send a request to server, and server responses with an instruction. The problem is I placed the drawing function at the end of my code. My client-side drawing function was never found!
 
@@ -1171,7 +1170,6 @@ I'm also interested in having another meeting if you all keen? Saturday or Sunda
 If Gaoxin and I are good at programming, we can develop some proof of concepts for some artefacts from the document.
 
 
-
 **26-02-15**
 
 Here is something we can have a look for poster.
@@ -1181,7 +1179,7 @@ http://www.writing.engr.psu.edu/posters.html
 
 **27-02-15**
 
-**8-9am**
+*8-9am*
 
 Completed concurrent drawing for my prototype. I think the coding part is not difficult. 
 
@@ -1192,5 +1190,7 @@ Completed concurrent drawing for my prototype. I think the coding part is not di
 Started working on mid-project review. Reviewed the assessment details. Put some thoughts on the project variation from our proposal feedback. Need to discuss with Charlotte and Gaoxin this week.
 
 **03-03-15**
+
 *6-6:54pm*
+
 Well, I didn't know I need to keep a work log with provable timestamps until yesterday's R&D lecture. So I put pretty much everything into this wiki. I will from now on update it at my best.
