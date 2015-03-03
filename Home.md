@@ -71,3 +71,23 @@ The solution as below:
 - Post the summary onto Google doc, so that the other group members can read and edit before sending it to clients. (Help us to resolve potential conflicts within the team)
 - Forward minutes to client/etc.
 I wanted to get some feedback from current team, so that we can predict how performance of such method. James later on commented that they have been working on the same thing.
+
+
+**31-07-2014**
+**8-10am**
+
+We met Vicki and had a walk-through with Helen on UpStage. From today's experience, it is obvious that current version has bugs and previous team could not resolve the issue. I must say that we lost our opportunities to ask Vicki about the expectations from our client.
+
+**10am-12pm**
+
+Project lecture, Anne talked about project proposal and what we need to work on. At this point, I think we should start working on this as some assignments will be due by the time.
+
+**2-4pm**
+
+All the new team members attended the meeting. We cleared some questions on the project. From now on, we will start preparing the draft of our proposal. Hopefully we can get our first draft soon so that we can send to Anne and get feedback. The time is quite tight.
+
+
+
+**01-08-2014**
+
+**8–10am & 2:40-7pm:**
