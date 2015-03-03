@@ -74,6 +74,7 @@ I wanted to get some feedback from current team, so that we can predict how perf
 
 
 **31-07-2014**
+
 **8-10am**
 
 We met Vicki and had a walk-through with Helen on UpStage. From today's experience, it is obvious that current version has bugs and previous team could not resolve the issue. I must say that we lost our opportunities to ask Vicki about the expectations from our client.
