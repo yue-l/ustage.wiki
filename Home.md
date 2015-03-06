@@ -1,6 +1,15 @@
 # Yue's UpStage Project Logbook
 
 
+**06-03-15**
+
+*10-11pm*
+
+Today I continued on proposing for more sophisticated methodologies for future team research. I think maybe we can try Software Prototyping strategy (Incremental Prototyping).The rational are:
+-Reduced time and cost
+-Verify feasibilities of different technologies
+
+
 **05-03-15**
 
 *7-8am*
