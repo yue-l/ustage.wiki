@@ -1,5 +1,23 @@
 # Yue's UpStage Project Logbook
 
+**10-03-15**
+
+*3-4:30pm*
+
+Attended supervisor meeting. Discussed about project status and planning.
+Tasks: 
+-Send a confirmation to Anne about next meeting on Monday next week.
+-Come up with a detailed plan.
+-Artefacts list
+-Front end technology list
+
+*5-7pm*
+
+Prepared artefacts: awaits approval
+Merged my individual report to mid-semester review
+
+Discussed with outgoing team members about the urgent tasks.
+Charlotte and Gaoxin will work on their individual report, meanwhile I will work on artefacts list and front end technologies.
 
 **06-03-15**
 
