@@ -20,6 +20,9 @@ Discussed with outgoing team members about the urgent tasks.
 Charlotte and Gaoxin will work on their individual report, meanwhile I will work on artefacts list and front end technologies.
 
 I found difficult for any team to achieve good result when there is no agreed standard.
+When today I discussed our tasks with Gaoxin, he told me that he has low expectation about this project. I didn't know what to say to him. I want to do this project properly with my full capacity. How to manage the different expectations is always a problem.
+
+
 
 **06-03-15**
 
