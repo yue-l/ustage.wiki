@@ -19,6 +19,8 @@ Merged my individual report to mid-semester review
 Discussed with outgoing team members about the urgent tasks.
 Charlotte and Gaoxin will work on their individual report, meanwhile I will work on artefacts list and front end technologies.
 
+I found difficult for any team to achieve good result when there is no agreed standard.
+
 **06-03-15**
 
 *10-11pm*
