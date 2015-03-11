@@ -1,5 +1,20 @@
 # Yue's UpStage Project Logbook
 
+**12-03-15**
+
+*0-1:13am*
+
+Completed a detailed plan with parallel processes. It is a gantt chart. Not sure how it will impact our Mid project review. I will send to Anne now as I think i promised to send Mid Project Review by Wednesday night.
+
+It is very exhausting task as I had also work for 6 hrs, and go to lectures for 2, study for the other papers for at least 1. Then I have put extra work when the other people do not commit as much as work I do. I have no idea how the other work on this project. I especially dislike Gaoxin's altitude towards UpStage project. In his word, "He does not expect high results from the project. He only cares about finding a job after his graduation". I do understand his idea; however, I think it is crucial to be practical as I cannot think of how a software production company would like lazy employees. Programming / Researching require independent work. Without dedication and effective self monitoring, the chances for delivering good products are very low.
+
+
+**11-03-15**
+
+*6 hours*
+
+Today I have spent quite long time on fixing what our mid semester review needs. Although I had limited communication with team, I think if there is extra work, someone must pick it up. I'm the someone always has to do most of the work. I treat this as challenges as I learn more from challenges.
+
 **10-03-15**
 
 *3-4:30pm*
