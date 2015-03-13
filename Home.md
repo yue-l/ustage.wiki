@@ -1,5 +1,12 @@
 # Yue's UpStage Project Logbook
 
+**13-03-15**
+
+*10pm-0am*
+
+Worked on UpStage Debian server installation on AUT UpStage server. As I received no further information from Ramon, I had to think about the overhead of team event next week.
+
+
 **12-03-15**
 
 *0-1:13am*
