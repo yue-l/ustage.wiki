@@ -1,5 +1,20 @@
 # Yue's UpStage Project Logbook
 
+**15-03-15**
+
+*11am-12pm*
+
+Looked into the causes of connection failure. 
+
+
+**14-03-15**
+
+*10am-12pm*
+Completed UpStage server installation on AUT machine. Tested connectivity from home. I can receive ping response; however, I have limited access to port content.
+
+Communicated to all stakeholders.
+
+
 **13-03-15**
 
 *10pm-0am*
