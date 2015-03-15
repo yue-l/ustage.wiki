@@ -1,5 +1,14 @@
 # Yue's UpStage Project Logbook
 
+
+
+**16-03-15**
+
+*7-8am*
+
+Worked on documentation for AUT Team SVN. I found many documents are not updated in time.
+
+
 **15-03-15**
 
 *11am-12pm*
