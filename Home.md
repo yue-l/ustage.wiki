@@ -7,6 +7,7 @@
 *7-8am*
 
 Worked on documentation for AUT Team SVN. I found many documents are not updated in time.
+Also asked if other team members can update my summer work into the portfolio.
 
 
 **15-03-15**
