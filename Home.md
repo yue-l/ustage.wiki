@@ -1,5 +1,10 @@
 # Yue's UpStage Project Logbook
 
+**17-03-15**
+
+*12-3:44am*
+
+It is difficult to go through all the work by myself. I thought someone might work on our review during I was working; I figured it wrong.
 
 
 **16-03-15**
@@ -9,6 +14,10 @@
 Worked on documentation for AUT Team SVN. I found many documents are not updated in time.
 Also asked if other team members can update my summer work into the portfolio.
 
+
+*10:30pm-12am*
+
+Worked on mid-project review. Revised first 2 sections.
 
 **15-03-15**
 
