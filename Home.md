@@ -6,6 +6,13 @@
 
 It is difficult to go through all the work by myself. I thought someone might work on our review during I was working; I figured it wrong.
 
+*After mid project review*
+
+Planning is difficult. We can't get it right in the first place, thus we can't even start following the current plan. Project Mid project review takes on Week 3. We apparently wasted time in past 3 weeks' work. The whole project to me, is a waterfall based model. Team can't start until the plan is approved by the reviewers.
+
+*9-10pm*
+Completed Client meeting with Helen and Paul. Prepared some questions for our client. We also can prioritize tasks for the issue list on team's git.
+
 
 **16-03-15**
 
