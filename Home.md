@@ -1,5 +1,9 @@
 # Yue's UpStage Project Logbook
 
+**20-03-15**
+
+Today's SE lab, we practised how Scrum works. I observed team dynamic is low whenever a personnel change occurs. How to solve the large overhead and maintain a good level of performance for UpStage is quite important. I just learned it today.
+
 **17-03-15**
 
 *12-3:44am*
