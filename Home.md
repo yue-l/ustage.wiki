@@ -1,5 +1,15 @@
 # Yue's UpStage Project Logbook
 
+**24-03-15**
+
+*12am-2am*
+
+As team could not meet up, I prepared our plan for semester 2 again. As Anne said we should have the similar structure as last semester. I didn't change much of the time frame. I'm also aware of the availability of team is quite tight. I changed iterations from 1 week to 2 weeks.
+
+I don't know what to say if they ask about 5 people should have 5 more manpower.
+
+Complete
+
 **20-03-15**
 
 Today's SE lab, we practised how Scrum works. I observed team dynamic is low whenever a personnel change occurs. How to solve the large overhead and maintain a good level of performance for UpStage is quite important. I just learned it today.
