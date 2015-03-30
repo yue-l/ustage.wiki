@@ -1,5 +1,9 @@
 # Yue's UpStage Project Logbook
 
+**30-03-15**
+Well, I had no chance working on UpStage last week. 2 assignments due over last weekend. Today, I received information form Siatua about our meeting. 1-2pm on Wednesday. I had a clash between the meeting and interview time. Postponed the time for interview.
+
+
 **24-03-15**
 
 *12am-2am*
