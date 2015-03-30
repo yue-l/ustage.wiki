@@ -1,6 +1,14 @@
 # Yue's UpStage Project Logbook
 
+**31-03-15**
+
+*7-8:20am*
+
+Edited Team Portfolio. Added summer work into team portfolio.
+
+
 **30-03-15**
+
 Well, I had no chance working on UpStage last week. 2 assignments due over last weekend. Today, I received information form Siatua about our meeting. 1-2pm on Wednesday. I had a clash between the meeting and interview time. Postponed the time for interview.
 
 
