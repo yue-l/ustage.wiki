@@ -1,5 +1,19 @@
 # Yue's UpStage Project Logbook
 
+**01-04-15**
+
+*1-2pm*
+
+Attended supervisor meeting. Discussed why taking shared work as precedence.
+
+*9-9:40pm*
+
+Completed supervisor meeting draft. Post on UpStage2015 group page.
+Pending for proofread by others
+
+Something worth thinking about as my reflection: I've been working by identifying possible actions. This obviously reduced my ability to describe things in a broad way. I probably also lack of relevant knowledge and practice. Need to improve this in mu future career.
+
+
 **31-03-15**
 
 *7-8:20am*
