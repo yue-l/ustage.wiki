@@ -1,5 +1,19 @@
 # Yue's UpStage Project Logbook
 
+
+**02-04-15**
+
+*8:30-9am*
+
+Completed meeting notes.
+
+Today we discussed about team meeting; however, there seems lacking of details.
+Am I worried too much?? Anne told us to complete work together as whole. I could point out something critical to my team. I looked into the next submitted item, poster. We need to put in-depth artefacts into the poster. The artefacts parts weight roughly 50% of poster work.
+
+Another concern, if there is no artefacts created, team progress will be questioned! People will be interested in how artefacts created. There must be a good approach to support our research/work.
+
+This is probably another reason to work together at the same time. We can have discussions. People can have opinions and narratives. These won't happen if we don't work as a team. If team work individually, we will be questioned why and how we created our artefacts without receiving support from the other team members and parts.
+
 **01-04-15**
 
 *1-2pm*
