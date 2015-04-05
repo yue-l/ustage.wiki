@@ -1,5 +1,11 @@
 # Yue's UpStage Project Logbook
 
+**05-04-15**
+
+Today, I found conflicts between my team. From supervisor meeting, team needs to get together and discuss how we can manage the tasks. Then yesterday/today I read Charlotte's post on our Facebook group. I think Charlotte tries to stick with the plan I came up with. She also said working individually is not a problem. The problem is to share understanding among the team instantly.
+
+I have no idea how it will work out. It seems the same routine as we had last year.
+
 
 **02-04-15**
 
