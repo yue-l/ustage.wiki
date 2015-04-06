@@ -1,5 +1,20 @@
 # Yue's UpStage Project Logbook
 
+**06-04-15**
+
+*11pm-*
+
+As I have not received any information from the rest of the team, I've decided to work alone. I shared my thought as much as I could via team Facebook page. There is no feedback, and I need to start now; otherwise, project research will interfere my other assignments.
+-What current functionality Flash provides, which specific technology does the job. 
+-Categorize the technologies into groups.
+-Introduce possible web technologies from HTML5 stack, and replace the current implementation provides.
+-proof of concepts (to be partial completed by the due day)
+
+-If I do #1, I can cover what features will be absent when Flash is removed.
+-If I do #2, I can simplify the complexity of the current implementation.
+-If I do #3, I can search for possible technologies to replace certain AS parts.
+-If I do #4, I can make some proof to support the value of my research.
+
 **05-04-15**
 
 Today, I found conflicts between my team. From supervisor meeting, team needs to get together and discuss how we can manage the tasks. Then yesterday/today I read Charlotte's post on our Facebook group. I think Charlotte tries to stick with the plan I came up with. She also said working individually is not a problem. The problem is to share understanding among the team instantly.
