@@ -5,6 +5,7 @@
 *11pm-*
 
 As I have not received any information from the rest of the team, I've decided to work alone. I shared my thought as much as I could via team Facebook page. There is no feedback, and I need to start now; otherwise, project research will interfere my other assignments.
+
 -What current functionality Flash provides, which specific technology does the job. 
 -Categorize the technologies into groups.
 -Introduce possible web technologies from HTML5 stack, and replace the current implementation provides.
