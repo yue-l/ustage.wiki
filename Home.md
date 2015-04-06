@@ -2,7 +2,7 @@
 
 **06-04-15**
 
-*11pm-*
+*11-11:30pm*
 
 As I have not received any information from the rest of the team, I've decided to work alone. I shared my thought as much as I could via team Facebook page. There is no feedback, and I need to start now; otherwise, project research will interfere my other assignments.
 
