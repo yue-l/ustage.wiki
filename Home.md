@@ -1,5 +1,11 @@
 # Yue's UpStage Project Logbook
 
+**11-04-15**
+
+*12pm-5pm*
+
+Prepared the structure of the research topic over semester break. As I go further into the software implementation, I found more deprecated syntaxes. I found UpStage's implementation is over complicated for the web application.
+
 **06-04-15**
 
 *11-11:30pm*
