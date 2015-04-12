@@ -1,5 +1,12 @@
 # Yue's UpStage Project Logbook
 
+**13-04-15**
+
+*12:13-2am*
+
+UpStage's stage build process is done by creating an instance in server's ram. Once stage is created, users can navigate to stage via hre. The server reserves certain number of memory for the stage.
+
+
 **11-04-15**
 
 *12pm-5pm*
