@@ -1,5 +1,17 @@
 # Yue's UpStage Project Logbook
 
+**14-04-15**
+
+*10am-3pm*
+
+Completed Flash research.
+As I go over the implementation, I learn more about the weakness of UpStage V3. I think why we did not do this when we firstly started our project??? It maybe team did not event fully understand what was happening. This seems contradicts with my supervisor's advice when we had our proposal. I think the best way to deliver a better product is to tear the current one down, and do test driven development for maybe 1-2 sprints. In such way, team can guarantee sharing the understanding at all time. 
+
+Yesterday, Gaoxin made a comment on team Facebook page, saying he is confused and he does not know what to do. Well, this is the second week of semester break. It is really difficult for me to help him. I do 3 papers this semester, and have a part time job, which makes me very busy. Gaoxin only does the r&d paper, I think he is not committed to this project. 
+
+We started doing UpStage at the same time. We knew we did wrong last semester. I spent quite much time on project over the summer holiday. Gaoxin did not do anything, at all. Every time I ask him what he wants to do. Gaoxin always gives a general answer like "I want to do some programming". Well, his general statements will never come into enforcement.
+
+
 **13-04-15**
 
 *12:13-2am*
