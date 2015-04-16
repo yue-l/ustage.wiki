@@ -1,5 +1,10 @@
 # Yue's UpStage Project Logbook
 
+**16-06-15**
+
+Today I shared my UpStage front-end analysis with my team. Maybe once I uploaded my work, I will get some feedback from the others.
+
+
 **14-04-15**
 
 *10am-3pm*
