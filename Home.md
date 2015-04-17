@@ -1,6 +1,31 @@
 # Yue's UpStage Project Logbook
 
-**16-06-15**
+**18-04-15**
+
+*12-9am*
+
+Today I spent some quite on making changes on V3.3 UpStage code.
+I aim to replace some code to satisfy my client's new requirement.
+
+Checked ticket #258 clickable url link and #254 blank stage after reloading.
+Problems still exist, but I made major progress on narrowing down the causes.
+
+For #258, TextField class doesn't involve in updating text. (thinking about removing unnecessary lines of code. Too much redundant code has caused quite a lot of time to read)
+
+For #254, I remembered UpStage application would save stage information in 2014. There were 4-5 times server down times. I investigated different scenarios, and found possible causes. However, I have not obtained any information from Paul and Douglas about UpStage server build process on the public server yet.
+
+I had some new ideas on thinking my project. From the hour tracks for my team, I spend quite much more time than the others. I think this is an obvious sign for a low performing team. 
+
+I meant to undertake a reasonable amount of work time individually. However, my team mates somehow move slowly (or no move at all). For instance, we received requests from Helen because UpStage public server was down. Helen would have a performance in the following 2 weeks. She emailed us to investigate causes and find possible solutions. Maybe October was a busy time for everyone, no other team members would do anything (I received some advice from James, but that's all I had). I pulled 2 nights on the investigation as I thought the performance was quite crucial to my client. We advised Helen to choose 8083 for the following performance (As I checked 8083 was once used during UpStage 10th year anniversary event, so 8083 must be stable. The documentation indicated Version 3 was "stable").
+
+In the above case, James told me Helen only sent email to "upstage developers" rather than AUTUpStageTeam, we were not responsible for server down issue. I was confused as I thought team should work for our client's best interest, and AUT team has its own server, so we could help to narrow down the causes. Maybe I care too much. 
+
+Anyway, this task took me 2 nights. If we could do it as a team, it might only took us 6 hours to solve the issue. Agile always encourages team participation. Team participation plays a core role, and teamwork collapses when there is little team work.
+
+With the longer to be in AUT UpStage Team, I increasingly found more similar cases. I feel quite pessimistic towards to my team. I face a dilemma: either I do all the work or none of the work gets done. Such situation has affected my work, allocated time for other papers and my personal life.
+
+
+**16-04-15**
 
 Today I shared my UpStage front-end analysis with my team. Maybe once I uploaded my work, I will get some feedback from the others.
 
