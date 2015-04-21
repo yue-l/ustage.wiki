@@ -1,5 +1,13 @@
 # Yue's UpStage Project Logbook
 
+**21-04-15**
+
+*3:30-5:30pm*
+
+Helped team to work on proposal revision.
+Discussed about tomorrow's topics.
+Organized the work during break.
+
 **18-04-15**
 
 *12-9am*
