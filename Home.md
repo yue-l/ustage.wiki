@@ -1,5 +1,11 @@
 # Yue's UpStage Project Logbook
 
+**24-04-15**
+
+*8-9am*
+
+Completed #200 ticket fixing. Changed version for the latest v3 code.
+
 **22-04-15**
 
 *8-10:30pm*
