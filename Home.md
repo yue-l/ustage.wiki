@@ -1,5 +1,11 @@
 # Yue's UpStage Project Logbook
 
+**22-04-15**
+
+*8-10:30pm*
+
+Attended virtual client meeting on AUT UpStage server. Identified issues about UpStage version. and possible sound problem.
+
 **21-04-15**
 
 *3:30-5:30pm*
