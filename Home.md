@@ -6,6 +6,11 @@
 
 Completed #200 ticket fixing. Changed version for the latest v3 code.
 
+*3-4pm*
+
+Received a request from Helen. She suggests if we can improve the current UpStage build processes.
+
+
 **22-04-15**
 
 *8-10:30pm*
