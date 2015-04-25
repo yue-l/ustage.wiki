@@ -1,5 +1,16 @@
 # Yue's UpStage Project Logbook
 
+**26-04-15**
+
+*12-7am*
+
+Tonight my work is to rebuild UpStage server, and test upstage Python executables thoroughly.
+Found executables can miss client.swf during build process.
+Ant targets are okay.
+
+Roughly categorized dependencies into different groups, so that there may be a much more efficient method for the building process.
+
+
 **24-04-15**
 
 *8-9am*
