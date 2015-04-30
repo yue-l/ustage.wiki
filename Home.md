@@ -39,6 +39,11 @@ Consolidated the details of Debian server installation and updated Ant Target fo
 >The files below must be downloaded from Internet and x86 only.
 
 >libgdbmg1_1.7.3-28_i386.deb rsynth_2.0-6_i386.deb
+
+>wget http://ftp.kr.debian.org/debian-archive/debian/pool/main/g/gdbm173/libgdbmg1_1.7.3-28_i386.deb
+
+>wget http://archive.debian.org/debian-archive/debian/pool/non-free/r/rsynth/rsynth_2.0-6_i386.deb
+
 >dpkg -i $theDebFile
 
 >Simplejson package installation
@@ -46,6 +51,22 @@ Consolidated the details of Debian server installation and updated Ant Target fo
 >aptitude install simplejson
 
 >zope.interface-3.3.0 python-twisted8.2 need to be extracted, then installed by python command.
+
+>wget http://tmrc.mit.edu/mirror/twisted/Twisted/8.2/Twisted-8.2.0.tar.bz2
+
+>tar jxf Twisted-8.2.0.tar.bz2
+
+>cd Twisted-8.2.0
+
+>python setup.py install
+
+>Download zope.interface-3.3.0.tar.gz from Python site.
+
+>extract zope.interface-3.3.0.tar.gz
+
+>cd zope.interface-3.3.0.tar.gz
+
+>python setup.py install
 
 >Tested on Python2.7.3 (instead of 2.5.3)
 >End
