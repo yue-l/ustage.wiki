@@ -1,5 +1,25 @@
 # Yue's UpStage Project Logbook
 
+
+**30-04-15**
+
+*3-4:50pm*
+
+Worked on Apache Ant failure from yesterday. 
+Tested on AUT server.
+Rebuilt AUT UpStage server due to GUI failure.
+
+
+**29-04-15**
+
+*8-9:40pm*
+
+Had client meeting with Helen, Vicki, Paul with Gaoxin & Siatua.
+
+We discussed about the current problem in the UpStage build process.
+
+Team decided to meet up on 13th of May.
+
 **26-04-15**
 
 *12-7am*
