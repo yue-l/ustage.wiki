@@ -14,28 +14,35 @@ Consolidated the details of Debian server installation and updated Ant Target fo
 
 > UpStage Server Installation
 
->Debian server setup with Python 2.7\n
+>Debian server setup with Python 2.7
+
 >source.list must contain all the corresponding repositories. Including the commented.
 
 >Dependencies installation simply followed the dependency list.
 
->It is generally okay to use apt-* to get the most dependencies:\n
+>It is generally okay to use apt-* to get the most dependencies:
+
 >aptitude install espeak festival gif2png libgif4 lame libjpeg62 netpbm python-pymad swftools mtasc swfmill python-dev
 
->mbrola voices\n
+>mbrola voices
+
 >apt-get install mbrola-*
 
->Install essential development tools\n
+>Install essential development tools
+
 >aptitude install build-essential
 
->Flash plugin needs to update Debian repository for non-free packages.\n
+>Flash plugin needs to update Debian repository for non-free packages.
+
 >aptitude install flashplugin-nonfree
 
 >The files below must be downloaded from Internet and x86 only.
+
 >libgdbmg1_1.7.3-28_i386.deb rsynth_2.0-6_i386.deb
 >dpkg -i $theDebFile
 
 >Simplejson package installation
+
 >aptitude install simplejson
 
 >zope.interface-3.3.0 python-twisted8.2 need to be extracted, then installed by python command.
