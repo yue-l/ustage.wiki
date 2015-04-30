@@ -20,7 +20,10 @@ Consolidated the details of Debian server installation and updated Ant Target fo
 >Dependencies installation simply followed the dependency list.
 
 >It is generally okay to use apt-* to get the most dependencies:
->aptitude install espeak festival gif2png libgif4 lame libjpeg62 netpbm python-pymad mbrola-* swftools mtasc swfmill python-dev
+>aptitude install espeak festival gif2png libgif4 lame libjpeg62 netpbm python-pymad swftools mtasc swfmill python-dev
+
+>mbrola voices
+>apt-get install mbrola-*
 
 >Install essential development tools
 >aptitude install build-essential
