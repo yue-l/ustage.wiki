@@ -9,6 +9,39 @@ Worked on Apache Ant failure from yesterday.
 Tested on AUT server.
 Rebuilt AUT UpStage server due to GUI failure.
 
+*7-8:50pm*
+Consolidated the details of Debian server installation and updated Ant Target for building process
+
+### UpStage Server Installation ###
+
+Debian server setup with Python 2.7
+source.list must contain all the corresponding repositories. Including the commented.
+
+Dependencies installation simply followed the dependency list.
+
+It is generally okay to use apt-* to get the most dependencies:
+aptitude install espeak festival gif2png libgif4 lame libjpeg62 netpbm python-pymad mbrola-* swftools mtasc swfmill python-dev
+
+Install essential development tools
+aptitude install build-essential
+
+Flash plugin needs to update Debian repository for non-free packages.
+aptitude install flashplugin-nonfree
+
+The files below must be downloaded from Internet and x86 only.
+libgdbmg1_1.7.3-28_i386.deb rsynth_2.0-6_i386.deb
+dpkg -i $theDebFile
+
+Simplejson package installation
+aptitude install simplejson
+
+
+zope.interface-3.3.0 python-twisted8.2 need to be extracted, then installed by python command.
+
+Tested on Python2.7.3 (instead of 2.5.3)
+
+
+### End ###
 
 **29-04-15**
 
