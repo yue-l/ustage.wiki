@@ -68,9 +68,13 @@ Consolidated the details of Debian server installation and updated Ant Target fo
 
 >python setup.py install
 
->Now UpStage dependencies are installed. Then take below steps:
+>Now UpStage dependencies are installed. Then take below steps to make sure everything is okay:
 
 >When first time building UpStage, "ant build" will fail and generate a "temp" folder in UpStage root directory. You must copy "temp" folder to client/src/temp path.
+
+>python install.py cc
+
+>above step will compile front end resources and make sure no file is missing. Otherwise, you may get blank page when entering into a stage. You must read the output as errors are not spotted on the go. This process must be done by reading the output thoroughly.
 
 >Tested on Python2.7.3 (instead of 2.5.3)
 >End
