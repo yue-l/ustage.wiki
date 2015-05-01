@@ -1,5 +1,11 @@
 # Yue's UpStage Project Logbook
 
+**01-05-15**
+
+*7-9am*
+
+Refined the server setup procedure.
+
 
 **30-04-15**
 
