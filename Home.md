@@ -76,6 +76,9 @@ Consolidated the details of Debian server installation and updated Ant Target fo
 
 >above step will compile front end resources and make sure no file is missing. Otherwise, you may get blank page when entering into a stage. You must read the output as errors are not spotted on the go. This process must be done by reading the output thoroughly.
 
+>May sure policy ports are checked when completing the tests
+>fuser 8081/tcp 3000/tcp 7230/tcp
+
 >Tested on Python2.7.3 (instead of 2.5.3)
 >End
 
