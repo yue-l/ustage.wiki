@@ -1,5 +1,11 @@
 # Yue's UpStage Project Logbook
 
+**04-05-15**
+
+*1-2pm*
+
+We had supervisor meeting with Anne this afternoon. We went over the feedback from proposal and the items that we discussed with client last week. Team will focus building up artefacts in the next few weeks. I think we need to meet up again to organize our tasks; however, currently most of us are occupied by the other assignments. For instance, Charlotte and I have assignments due soon. I need to finish the assignment first, then I can contribute some value to my project.
+
 **01-05-15**
 
 *7-9am*
