@@ -29,87 +29,49 @@ Rebuilt AUT UpStage server due to GUI failure.
 
 *7-8:50pm*
 Consolidated the details of Debian server installation and updated Ant Target for building process
-
+```
 > UpStage Server Installation
-
 >Debian server setup with Python 2.7
-
 >source.list must contain all the corresponding repositories. Including the commented.
-
 >Dependencies installation simply followed the dependency list.
-
 >It is generally okay to use apt-* to get the most dependencies:
-
 >aptitude install espeak festival gif2png libgif4 lame libjpeg62 netpbm python-pymad swftools mtasc swfmill python-dev
-
 >mbrola voices
-
 >apt-get install mbrola-*
-
 >Install essential development tools
-
 >aptitude install build-essential
-
 >Flash plugin needs to update Debian repository for non-free packages.
-
 >aptitude install flashplugin-nonfree
-
 >The files below must be downloaded from Internet and x86 only.
-
 >libgdbmg1_1.7.3-28_i386.deb rsynth_2.0-6_i386.deb
-
 >wget http://ftp.kr.debian.org/debian-archive/debian/pool/main/g/gdbm173/libgdbmg1_1.7.3-28_i386.deb
-
 >wget http://archive.debian.org/debian-archive/debian/pool/non-free/r/rsynth/rsynth_2.0-6_i386.deb
-
 >dpkg -i $theDebFile
-
 >Simplejson package installation
-
 >aptitude install simplejson
-
 >zope.interface-3.3.0 python-twisted8.2 need to be extracted, then installed by python command.
-
 >wget http://tmrc.mit.edu/mirror/twisted/Twisted/8.2/Twisted-8.2.0.tar.bz2
-
 >tar jxf Twisted-8.2.0.tar.bz2
-
 >cd Twisted-8.2.0
-
 >python setup.py install
-
 >Download zope.interface-3.3.0.tar.gz from Python site.
-
 >extract zope.interface-3.3.0.tar.gz
-
 >cd zope.interface-3.3.0.tar.gz
-
 >python setup.py install
-
 >Now UpStage dependencies are installed.
 >When building UpStage instance with Ant Target commands, follow below steps to make sure previous server setup processes are correct.
-
 >\#1 python install.py cc
-
 >above step will compile front end resources and make sure no file is missing. Otherwise, you may get blank page when entering into a stage. You must read the output as errors are not spotted on the go. This process must be done by reading the output thoroughly.
-
 >\#2 open your preferred text editor, and open "build.properties" from UpStage server folder path.
-
 >Basic settings will specify the details of UpStage version; however, it currently does not affect the actual version labelling in the UpStage instance site. So it it okay to skip the changes in basic settings.
-
 >\#3 server port settings are important to server set up process. Make sure policy ports are available by completing the tests. In terminal, use command fuser to check the availability of the port. For instance,
-
 >\#4 fuser 8081/tcp 3000/tcp 7230/tcp
-
 >Once all the steps are completed, we will complete server setup by executing:
-
 >\#5 ant build
-
 >\#6 ant run
-
 >Tested on Python2.7.3 (instead of 2.5.3)
 >End
-
+```
 **29-04-15**
 
 *8-9:40pm*
