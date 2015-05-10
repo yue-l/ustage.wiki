@@ -1,5 +1,11 @@
 # Yue's UpStage Project Logbook
 
+**11-05-15**
+
+*7-9pm*
+
+Completed detailed UpStage setup process from the work on 30-04-15.
+
 **04-05-15**
 
 *1-2pm*
