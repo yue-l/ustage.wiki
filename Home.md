@@ -86,17 +86,26 @@ Consolidated the details of Debian server installation and updated Ant Target fo
 
 >python setup.py install
 
->Now UpStage dependencies are installed. Then take below steps to make sure everything is okay:
+>Now UpStage dependencies are installed.
+>When building UpStage instance with Ant Target commands, follow below steps to make sure previous server setup processes are correct.
 
->When first time building UpStage, "ant build" will fail and generate a "temp" folder in UpStage root directory. You must copy "temp" folder to client/src/temp path.
-
->python install.py cc
+>\#1 python install.py cc
 
 >above step will compile front end resources and make sure no file is missing. Otherwise, you may get blank page when entering into a stage. You must read the output as errors are not spotted on the go. This process must be done by reading the output thoroughly.
 
->May sure policy ports are checked when completing the tests
+>\#2 open your preferred text editor, and open "build.properties" from UpStage server folder path.
 
->fuser 8081/tcp 3000/tcp 7230/tcp
+>Basic settings will specify the details of UpStage version; however, it currently does not affect the actual version labelling in the UpStage instance site. So it it okay to skip the changes in basic settings.
+
+>\#3 server port settings are important to server set up process. Make sure policy ports are available by completing the tests. In terminal, use command fuser to check the availability of the port. For instance,
+
+>\#4 fuser 8081/tcp 3000/tcp 7230/tcp
+
+>Once all the steps are completed, we will complete server setup by executing:
+
+>\#5 ant build
+
+>\#6 ant run
 
 >Tested on Python2.7.3 (instead of 2.5.3)
 >End
