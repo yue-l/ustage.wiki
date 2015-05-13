@@ -1,5 +1,17 @@
 # Yue's UpStage Project Logbook
 
+**13-05-15**
+
+*7-10pm*
+
+Held client meeting. Identified new major research area: Project Deployment. As UpStage Debian server was designed to operate under 500MB RAM, the new design must be RAM efficient. Furthermore, UpStage implementation must have better architecture design to resolve media synchronization issues for the current implementation. Current V3 does not enforce media content synchronization as browser loads swf template, then load everything assigned to the stage to the dedicated template. As a result, new media will be not displayed for existing users.
+
+Also discussed about weekly tasks. As there will be overlaps between research topics and high priority tasks, I think maybe I work on the high priority tasks as I'm familiar with current implementation. I can achieve more than the other members.
+
+I also need to finish my reflection. I have been editing it since the beginning of this semester. I had many thoughts; however, I don't know if it is appropriate to express my feelings (as I have a lot of negative ideas). I will ask Quentin Alan at Learning Development Centre.
+
+Team will meet up again next week.
+
 **11-05-15**
 
 *7-9pm*
