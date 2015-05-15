@@ -1,5 +1,12 @@
 # Yue's UpStage Project Logbook
 
+**15-05-15**
+
+*8-11pm*
+
+Worked on investigation of UpStage server deployment.
+
+
 **13-05-15**
 
 *7-10pm*
@@ -78,7 +85,7 @@ Consolidated the details of Debian server installation and updated Ant Target fo
 
 >Simplejson package installation
 
->aptitude install simplejson
+>aptitude install python-simplejson python2.7-simplejson
 
 >zope.interface-3.3.0 python-twisted8.2 need to be extracted, then installed by python command.
 
