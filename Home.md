@@ -91,7 +91,9 @@ Consolidated the details of Debian server installation and updated Ant Target fo
 
 >wget http://tmrc.mit.edu/mirror/twisted/Twisted/8.2/Twisted-8.2.0.tar.bz2
 
->tar jxf Twisted-8.2.0.tar.bz2
+>tar jxf Twisted-8.2.0.tar.bz2 this might not work
+
+>tar xvfj Twisted-12.0.0.tar.bz2
 
 >cd Twisted-8.2.0
 
