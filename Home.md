@@ -1,11 +1,22 @@
 # Yue's UpStage Project Logbook
 
+**6-05-15**
+
+*2-6pm*
+
+Started consolidating my previous work for tomorrow's meeting. Updated my reflection, wrote reflection in chronological order with my thoughts changes.
+
+Refined server installation documentation, sent to Paul to confirm about production deployment.
+
+I don't have enough time to put my description for front-end analysis into diagram as I have other 2 assignments due soon.
+
 **15-05-15**
 
 *8-11pm*
 
 Worked on investigation of UpStage server deployment.
 
+Completed server installation document on UpStage repo wiki.
 
 **13-05-15**
 
