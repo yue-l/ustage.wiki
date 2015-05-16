@@ -1,4 +1,4 @@
-# Yue's UpStage Project Logbook
+# Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
 **6-05-15**
 
