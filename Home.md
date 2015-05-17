@@ -1,5 +1,13 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**17-05-15**
+
+*4-6pm*
+
+Had team meeting. Prioritized tasks for the remainder of this semester.
+
+Discussed issues and research topics.
+
 **16-05-15**
 
 *2-6pm*
