@@ -1,5 +1,29 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**19-05-15**
+
+*3:10-5:10pm*
+
+Had supervisor meeting today. 
+
+Discussions:
+- Team's detailed plan for the rest of the semester. However, this is delayed.
+- High priority issues about server deployment methods (python executables & Ant Targets).
+- The project scopes and objectives for 2015 team.
+- Topic about ActionScript3. ActionScript3 is not implemented in UpStage V3 as Mtasc can only  compile ActionScript2 files. Checked this situation with client already.
+- The number of bugs fixed in the V3 implementation. Team discussed about the synchronization issues with ticket number: 203 230 238 243 249 253 254 264. Team excluded these bugs from its scope for this semester. Ticket number: 258 260 250 234 227 are considered fixable. Team will work on this in the following weeks.
+- Clarified the relation between MovieClip, ActionScript and Flash. Explained MovieClip class belongs to ActionScript API, and Flash provides the environment for ActionScirpt object to reside in.
+- Achievements: Team must get some research done, and some bug fixing done for the completing team.
+- Di
+- Decided next meeting time at 3pm next Tuesday.
+
+Actions
+
+- Charlotte will update the detailed plan and send it to Anne before Thursday.
+- The detailed plan from week 9 (inclusive as the time of work for server deployment).
+- For the difficult bugs, team should also look into maybe earlier versions such as 2.4. As some of the issues did not occur at the time.
+
+
 **17-05-15**
 
 *4-6pm*
