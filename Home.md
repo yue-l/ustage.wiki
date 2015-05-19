@@ -14,7 +14,6 @@ Discussions:
 - The number of bugs fixed in the V3 implementation. Team discussed about the synchronization issues with ticket number: 203 230 238 243 249 253 254 264. Team excluded these bugs from its scope for this semester. Ticket number: 258 260 250 234 227 are considered fixable. Team will work on this in the following weeks.
 - Clarified the relation between MovieClip, ActionScript and Flash. Explained MovieClip class belongs to ActionScript API, and Flash provides the environment for ActionScirpt object to reside in.
 - Achievements: Team must get some research done, and some bug fixing done for the completing team.
-- Di
 - Decided next meeting time at 3pm next Tuesday.
 
 Actions
