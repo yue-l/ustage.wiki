@@ -1,5 +1,15 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**21-05-15**
+
+*7-10am*
+
+Worked on source compilation processes for UpStage. Apparently the coding path was set wrongly. Mtasc compilation was omitted. I think maybe install.py contains the compilation commands; however, the commands not working properly.
+    
+    python install.py cc
+
+
+
 **19-05-15**
 
 *3:10-5:10pm*
