@@ -8,7 +8,17 @@ Worked on source compilation processes for UpStage. Apparently the coding path w
     
     python install.py cc
 
+Before we enter the process, we must get into the client path
 
+    cd client/src
+
+Then we complete compile the source with mtasc
+
+    mtasc -v -version 8 -msvc -wimp -strict -frame 1 -header 320:200:30 -trace App.debug -swf temp/classes.swf App.as
+
+Then back to the project root path and execute 
+
+    python install.py cc
 
 **19-05-15**
 
