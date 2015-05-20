@@ -2,7 +2,7 @@
 
 **21-05-15**
 
-*7-10am*
+*7-11am*
 
 Worked on source compilation processes for UpStage. Apparently the coding path was set wrongly. Mtasc compilation was omitted. I think maybe install.py contains the compilation commands; however, the commands not working properly.
     
