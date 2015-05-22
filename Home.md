@@ -1,5 +1,15 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**23-05-15**
+
+*7-11am*
+
+Yesterday I helped Charlotte and Siatua on server deployment processes on AUT server.
+
+Continued compilation processes in UpStage version 3 beta release. mtasc must compile the classes under specific path, else not work at all. swftools compilation fails.
+
+These situations persist in v3beta release. the last commit on git was Nov 2013. Need to look into the details for the change
+
 **21-05-15**
 
 *7-11am*
