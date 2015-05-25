@@ -1,8 +1,16 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**26-05-15**
+
+*12-6am*
+
+Completed compilation fixes; while the swf files still fail to play multiple frames on the stage, same situation happens to all the release versions since v2.4.
+
+I have recorded in [Animation fails to play](https://github.com/AUTUpStageTeam/UpStage/issues/268)
+
 **25-05-15**
 
-*11:30-12:30*
+*11:30-12:00am*
 
 Attended project session. Learned how to prepare my portfolio; however, I'm not sure if I'm doing the right thing. It concerns me that team tends to withdraw from participation. I feel too much pressure this semester. But I also think I made a good call during summer holiday. I had time investigating how UpStage works, and developed a prototype based on my assumptions.
 
