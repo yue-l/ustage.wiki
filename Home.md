@@ -1,5 +1,18 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**25-05-15**
+
+*11:30-12:30*
+
+Attended project session. Learned how to prepare my portfolio; however, I'm not sure if I'm doing the right thing. It concerns me that team tends to withdraw from participation. I feel too much pressure this semester. But I also think I made a good call during summer holiday. I had time investigating how UpStage works, and developed a prototype based on my assumptions.
+
+Team has huge issues with participation, and the symptoms can be observed as below:
+
+- People tend to be very quiet throughout the entire meeting session.
+- People talk things without specific details regarding to their research/tasks, especially when they get asked some questions.
+- Evidence of quality work (maybe this is a different topic).
+
+
 **23-05-15**
 
 *7-11am*
