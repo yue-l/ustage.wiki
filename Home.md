@@ -1,5 +1,9 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**27-05-15**
+
+Today, I was contacted by another R&D team regarding to Linux server installation. I dont have a clear idea what technologies are involved. 
+
 **26-05-15**
 
 *12-6am*
@@ -7,6 +11,11 @@
 Completed compilation fixes; while the swf files still fail to play multiple frames on the stage, same situation happens to all the release versions since v2.4.
 
 I have recorded in [Animation fails to play](https://github.com/AUTUpStageTeam/UpStage/issues/268)
+
+*3:15-3:45pm*
+
+Team had supervisor meeting. I think team rushed through about our plan again. Team thought maybe to postpone the client meeting on Wednesday. All other team members will perform UpStage server deployment on maybe virtual machine. I had no clue why Anne wanted this. According to Paul, only experienced people end up with server deployment. As I recall, my advice was ignored by the team anyway. Hmmm, is this a random test activity for the team, so that we can say we did something????? According the time, everyone should be at lab 501 around 19:30.
+
 
 **25-05-15**
 
