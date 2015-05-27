@@ -4,6 +4,11 @@
 
 Today, I was contacted by another R&D team regarding to Linux server installation. I dont have a clear idea what technologies are involved. 
 
+*8:10-9:30pm*
+
+For server deployment process, I waited for the other members to participate. However, I waited since 7:30pm (the time we supposed to meet our client. We cancelled the meeting for today's test work). Sia showed at 8:10, we could only make limited progress. I'm not happy about this.
+
+
 **26-05-15**
 
 *12-6am*
