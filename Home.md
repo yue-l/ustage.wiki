@@ -1,5 +1,12 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**28-05-15**
+
+Received a request from Anne this afternoon. Team must meet up after Tuesday's poster session to work together. Main focuses are:
+
+- Completion team must produce outputs for the project. This will be a consolidating process.
+- New team must come up with a viable plan for the second semester as team's been having many meeting without much outputs.
+
 **27-05-15**
 
 Today, I was contacted by another R&D team regarding to Linux server installation. I dont have a clear idea what technologies are involved. 
