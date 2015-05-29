@@ -1,5 +1,11 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**29-05-15**
+
+Met Sound Sky project team. Discussed the basic things team needs to do. decided to ask for permissions of desktop configuration and new account for the server from school resources. From my experience, the server setup process may be done by Ruby-related(usure) + Bash.
+
+For UpStage, team decided to meet up on Sunday, and work on server deployment processes. We need to get this done before we meet our client next week.
+
 **28-05-15**
 
 Received a request from Anne this afternoon. Team must meet up after Tuesday's poster session to work together. Main focuses are:
