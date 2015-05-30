@@ -1,5 +1,12 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**30-05-15**
+
+*1-4pm*
+
+Formatted Reflective Report format in LaTeX. Edited team portfolio. Drafted position paper for Continuous Integration. Saw Charlotte this afternoon at school today. She said she will complete the plan. Since next week will be the last week of classes, I'm not sure if this will help us. Well, can't ask for too much at this circumstances. Gaoxin and Siatua confirmed they will be at uni to test out the latest server installation manual. I think I need to go to uni as soon as I finish work this afternoon. Maybe do a little modification on school desktop, so that we can have space for debian virtualbox.
+ 
+
 **29-05-15**
 
 Met Sound Sky project team. Discussed the basic things team needs to do. decided to ask for permissions of desktop configuration and new account for the server from school resources. From my experience, the server setup process may be done by Ruby-related(usure) + Bash.
