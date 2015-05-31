@@ -1,5 +1,11 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**01-06-15**
+
+*2-pm*
+
+Went to server installation activity on Sunday. The event supposed to start at 2pm; however, only William and I arrived on time.
+
 **30-05-15**
 
 *1-4pm*
