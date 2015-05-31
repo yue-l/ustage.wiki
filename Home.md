@@ -6,6 +6,9 @@
 
 Went to server installation activity on Sunday. The event supposed to start at 2pm; however, only William and I arrived on time.
 
+Gaoxin arrived at 3pm
+
+
 **30-05-15**
 
 *1-4pm*
