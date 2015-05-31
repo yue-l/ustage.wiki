@@ -2,7 +2,11 @@
 
 **01-06-15**
 
-*2-pm*
+Thinking I need to work on my home server.
+
+**31-05-15**
+
+*2:30pm-12am*
 
 Went to server installation activity on Sunday. The event supposed to start at 2pm; however, only William and I arrived on time.
 
@@ -12,7 +16,7 @@ We worked on server deployment with daemonization process.
 
 Team identified the causes for issues with NotRepeatable issues #227, as the QA of the team, I think the same thing happens to the rest NotRepeatable issues in Version 3. 
 
-
+I worked on #267. I found the stage does not update in time when changes made to the source code. This makes UpStage really difficult to debug. Could it be something I did wrong???
 
 **30-05-15**
 
