@@ -6,7 +6,12 @@
 
 Went to server installation activity on Sunday. The event supposed to start at 2pm; however, only William and I arrived on time.
 
-Gaoxin arrived at 3pm
+Gaoxin arrived at 3pm, and eventually everyone arrived.
+
+We worked on server deployment with daemonization process.
+
+Team identified the causes for issues with NotRepeatable issues #227, as the QA of the team, I think the same thing happens to the rest NotRepeatable issues in Version 3. 
+
 
 
 **30-05-15**
