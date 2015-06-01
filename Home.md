@@ -4,6 +4,12 @@
 
 Thinking I need to work on my home server.
 
+*8-11pm*
+
+I think today, team finally is clicking. As least communication is much better than earlier days.
+
+I prepared my first position paper draft for synchronization on UpStage.
+
 **31-05-15**
 
 *2:30pm-12am*
