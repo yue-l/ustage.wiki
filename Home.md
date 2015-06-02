@@ -1,5 +1,11 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**02-06-15**
+
+*5-5:45pm*
+
+Supervisor meeting, we discussed about our progress on server deployment, research progress and tts prototypes. I was not surprised when my team did not know their time tracks. Maybe there isn't one for them yet. I have made a plan, to complete portfolio and proof of concepts by myself. This is a challenging year for me as I had to do 2 papers and project. In the following week, I need work on my DMS assignment.
+
 **01-06-15**
 
 Thinking I need to work on my home server.
