@@ -6,6 +6,10 @@
 
 Supervisor meeting, we discussed about our progress on server deployment, research progress and tts prototypes. I was not surprised when my team did not know their time tracks. Maybe there isn't one for them yet. I have made a plan, to complete portfolio and proof of concepts by myself. This is a challenging year for me as I had to do 2 papers and project. In the following week, I need work on my DMS assignment.
 
+*7-8pm*
+
+Helped Gaoxin with video streaming technology bit. As there is no clear picture of the details of video streaming technology. I would suggest to come up with stages, so we can break the work down to several parts. I know there is no way for UpStage to host streaming work considering the 500MB RAM constraint. There must be a dedicated streaming server to receive as much as data from user's webcam, and then feed the UpStage server with streaming media. I would divide the work into stages, so that even if not much work done for video streaming technology, there is a start to make some attempts. The greatest challenge to my team is dont know what to do, and then will not do anything.
+
 **01-06-15**
 
 Thinking I need to work on my home server.
