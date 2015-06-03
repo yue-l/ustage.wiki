@@ -1,5 +1,11 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**04-06-15**
+
+*5-8am*
+
+As Helen and Vicki told me that gif never works on UpStage, I tried something else. Did I accidentally make the right thing???? From my point of view, gif now works. All we need to do is to execute command /b, then gif backdrops will animate. I think maybe I installed gif2swf package. gif2swf package was never installed in the previous versions. I probably did something that no one could achieve in the last 6-8 years??? Well, my workload is still quite heavy. I need to work on my other assignments soon.
+
 **03-06-15**
 
 *12-3pm*
