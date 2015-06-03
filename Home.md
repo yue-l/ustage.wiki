@@ -6,6 +6,11 @@
 
 I summrised yesterday's supervisor meeting minutes. Also need to think about the client meeting activity at 7:30pm NZT.
 
+*7:30-9:30pm*
+
+Had client meeting. Charlotte and Siatua were absent, thought Gaoxin would be with us at project room. It turned out we had remote meeting as last time. I'm quite concerned about my project as I'm having quite heavy workload from my other 2 papers. Apparently, I'm doing the project alone. I dont know what the other did in their time, so I asked them to send their work to me, so that I can include them in our portfolio.
+
+
 **02-06-15**
 
 *5-5:45pm*
