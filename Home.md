@@ -1,5 +1,11 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**03-06-15**
+
+*12-3pm*
+
+I summrised yesterday's supervisor meeting minutes. Also need to think about the client meeting activity at 7:30pm NZT.
+
 **02-06-15**
 
 *5-5:45pm*
