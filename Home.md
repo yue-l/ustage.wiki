@@ -6,6 +6,16 @@
 
 As Helen and Vicki told me that gif never works on UpStage, I tried something else. Did I accidentally make the right thing???? From my point of view, gif now works. All we need to do is to execute command /b, then gif backdrops will animate. I think maybe I installed gif2swf package. gif2swf package was never installed in the previous versions. I probably did something that no one could achieve in the last 6-8 years??? Well, my workload is still quite heavy. I need to work on my other assignments soon.
 
+*1:10-2pm*
+
+SoundSky team supervisor meeting. I met Anthony and all members of SoundSky. It seems they having issues making the current product running on AUT server. I shared my knowledge on how I made UpStage server working.
+
+*6:30pm-9:30pm*
+
+Worked on portfolio, and converted documents into LaTeX format nicely generated pdf files. I have not heard from Charlotte for a very long time. I tried to reach her; however, I had to prepare just include all her work that I currently have. Gaoxin said he will complete his part on Saturday.
+
+Our client feedback is very good according to Anne; from the feedback, I found our achievements seem not related to what team proposed in the first place. So I think, maybe I change the objectives in portfolio?
+
 **03-06-15**
 
 *12-3pm*
