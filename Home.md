@@ -1,5 +1,11 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**06-06-15**
+
+*11am-2:30pm**
+
+Deployed UpStage instance with limit privilege user access. Explained what happened during the server setup processes. Made suggestions and asked Paul for further advice. I identified a potential way to break UpStage host server.
+
 **04-06-15**
 
 *5-8am*
