@@ -8,7 +8,7 @@ Deployed UpStage instance with limit privilege user access. Explained what happe
 
 *4-5:30pm*
 
-Worked on my reflection layout.
+Worked on my reflection layout, I need to consolidate the work from the other members as well.
 
 **04-06-15**
 
