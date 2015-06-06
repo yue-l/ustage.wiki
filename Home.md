@@ -6,6 +6,10 @@
 
 Deployed UpStage instance with limit privilege user access. Explained what happened during the server setup processes. Made suggestions and asked Paul for further advice. I identified a potential way to break UpStage host server.
 
+*4-5:30pm*
+
+Worked on my reflection layout.
+
 **04-06-15**
 
 *5-8am*
