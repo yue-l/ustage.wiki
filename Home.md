@@ -1,8 +1,14 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**07-06-15**
+
+*1:30-5:30*
+
+Met Charlotte and Gaoxin. Discussed about our portfolio and poster. Also defined some issues.
+
 **06-06-15**
 
-*11am-2:30pm**
+*11am-2:30pm*
 
 Deployed UpStage instance with limit privilege user access. Explained what happened during the server setup processes. Made suggestions and asked Paul for further advice. I identified a potential way to break UpStage host server.
 
