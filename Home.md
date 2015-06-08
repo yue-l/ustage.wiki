@@ -2,7 +2,9 @@
 
 **08-06-15**
 
-So I never heard from any of my team today. I worked on my reflection report. I think I wrote too much, and I was too kind to my team, and my team took my kindness as an advantage. What if I don't complete poster and portfolio? Don't think they can make it as all the evidences show my team always does last minute work.
+*1-3:40pm*
+
+So I did hear from any of my team today. I worked on my reflection report. I think I wrote too much, and I was too kind to my team, and my team took my kindness as an advantage. What if I don't complete poster and portfolio? Don't think they can make it as all the evidences show my team always does last minute work.
 
 **07-06-15**
 
