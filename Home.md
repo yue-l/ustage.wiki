@@ -1,5 +1,12 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**11-06-15**
+
+*1-5am*
+
+Worked on writing content for poster. Completed the most part except there are uncertainties about what to put in the artefact column. Charlotte and seem taking terms working on the poster. I prepared it in MS Publisher; however, have to switch to Photoshop in order to align with Charlotte.
+
+
 **08-06-15**
 
 *1-3:40pm*
