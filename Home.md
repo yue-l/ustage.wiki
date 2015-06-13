@@ -1,5 +1,17 @@
 # Yue's UpStage Project Logbook Semester2 2014 - Semester 1 2015
 
+**13-06-15**
+
+*4-10pm*
+
+Today is my final update for my logbook as a member of AUT UpStage Team. In the past year of my work, I have exceeded the minimum commitment of 300 hours requirement as outlined in my final year project descriptor. My record of actual work hours shows 429 hours and 41 minutes.
+
+I have a longer insight of UpStage as a developer, I think the next step for me, is to clarify UpStage dependencies as I found some Text-to-Speech parts remain unused, so I suspect if any of them can be removed from the current implementation.
+
+For the new implementation, I'm dedicated to build a single-paged web application that consolidating stage management and media update as part of UpStage application rather than being controlled by an external component.
+
+This logbook has been a good approach for me to reflect my work constantly, I have learned a lot from reviewing my previous work. I think this is purpose of retrospective meetings in Scurm -- to learn from mistakes, improvise and eventually overcome some difficult issues. I think I get the idea though I don't think I followed any particular methodology. IMHO, I always believe in the people. The people will always dominate software development activities, not the methodologies.
+
 **11-06-15**
 
 *1-5am*
