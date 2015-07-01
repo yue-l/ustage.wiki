@@ -25,10 +25,11 @@ Image related dependences:
 
 Network related dependencies:
 
--
+- python-twisted Event-based framework for internet applications (dependency package in wheezy 12)
 
 General Purpose dependencies:
 
 - python-dev  header files and a static library for Python (default)
 - python-simplejson   simple, fast, extensible JSON encoder/decoder for Python
+- python-zope.interface Interfaces for Python   (in wheezy 3.6.1-3)
 - libgdbmg1  - GNU dbm database routines (runtime version). [libc6 version]
