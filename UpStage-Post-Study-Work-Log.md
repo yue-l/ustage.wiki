@@ -42,3 +42,5 @@ I read about the difference between Python2 and Python3. I tested server deploym
 server may not need Flash plugin as dependency. (We have swftools mtasc swfmill to do the compilation bits). Flash plugin is only required for the clients to interact with stages via browsers.
 
 install.py contains the setups for pretty much everything, so I will look into TSS this time.
+
+I also tried to work on the clickable link. My current understanding is the whole chat box is wrapped into a long text stream. Each message is added with <br/>, so my initial guess might be wrong.
