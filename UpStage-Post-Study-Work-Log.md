@@ -1,6 +1,6 @@
-#####Post Study Work on UpStage
+#Post Study Work on UpStage
 
-######July 1 2015
+**July 1 2015**
 
 Tried to work on a minimal installation as I think we may have unnecessary dependencies for v3.4
 
@@ -35,3 +35,10 @@ General Purpose dependencies:
 - python-simplejson   simple, fast, extensible JSON encoder/decoder for Python
 - python-zope.interface Interfaces for Python   (in wheezy 3.6.1-3)
 - libgdbmg1  - GNU dbm database routines (runtime version). [libc6 version]
+
+**July 12 2015**
+
+I read about the difference between Python2 and Python3. I tested server deployment work for the current version.
+server may not need Flash plugin as dependency. (We have swftools mtasc swfmill to do the compilation bits). Flash plugin is only required for the clients to interact with stages via browsers.
+
+install.py contains the setups for pretty much everything, so I will look into TSS this time.
